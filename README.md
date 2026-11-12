@@ -146,9 +146,3 @@ backend/app/static/       the web page (HTML, CSS, JavaScript)
 backend/tests/            pytest suite
 ```
 
-## Ideas for next steps
-
-Add the extra columns from the larger CarDekho file (mileage, engine, power, seats), try per-brand models, show a
-price-versus-age chart for the chosen brand, and retrain on fresher listings.
-
-Built with Claude as a coding assistant.
