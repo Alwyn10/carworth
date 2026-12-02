@@ -4,4 +4,4 @@ __pycache__/
 *.pyc
 .env
 backend/data/*.csv
-backend/models/*.joblib
+
